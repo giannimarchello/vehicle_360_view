@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Inter", "Open Sans", sans-serif;
+  margin: 0;
+  overflow: hidden;
+  /* Neutralise le pull-to-refresh mobile en CSS, la ou le viewer le faisait
+     auparavant en interceptant `touchmove` sur tout le document. */
+  overscroll-behavior: none;
+  background: #171717;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+button {
+  cursor: pointer;
+}
+
+@keyframes pulse-hotspot {
+  0% {
+    box-shadow: 0 0 0 0px rgba(255, 255, 255, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 8px 4px rgba(255, 255, 255, 0.12);
+  }
+  100% {
+    box-shadow: 0 0 0 12px rgba(255, 255, 255, 0);
+  }
+}
+
+@keyframes hotspot-ping {
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes loader-bubble {
+  0%,
+  80%,
+  100% {
+    transform: scale(0.6);
+    opacity: 0.5;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@utility animate-pulse-hotspot {
+  animation: pulse-hotspot 2s infinite;
+}
+
+@utility animate-fade-in {
+  animation: fade-in 500ms ease-in-out;
+}
+
+
+.vertical-range {
+  transform: rotate(-90deg);
+  transform-origin: center center;
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  margin: 0;
+  padding: 0;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #2dd4bf;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  cursor: pointer;
+  margin-top: -4px;
+}
+
+input[type="range"]::-moz-range-track {
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.12);
+  border: none;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #2dd4bf;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  cursor: pointer;
+}

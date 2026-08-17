@@ -1,0 +1,24 @@
+name: vehicle-360-view
+
+services:
+  vehicle-360-view:
+    image: ${REGISTRY_IMAGE}:${IMAGE_TAG}
+    restart: unless-stopped
+
+    networks:
+      - proxy
+
+    labels:
+      traefik.enable: "true"
+      traefik.docker.network: "proxy"
+
+      traefik.http.routers.vehicle-360-view.rule: "Host(`view360.giannimarchello.dev`)"
+      traefik.http.routers.vehicle-360-view.entrypoints: "websecure"
+      traefik.http.routers.vehicle-360-view.tls: "true"
+      traefik.http.routers.vehicle-360-view.tls.certresolver: "letsencrypt"
+
+      traefik.http.services.vehicle-360-view.loadbalancer.server.port: "80"
+
+networks:
+  proxy:
+    external: true

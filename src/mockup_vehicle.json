@@ -1,0 +1,479 @@
+{
+    "scenesFlat": [
+        {
+            "type": "flat",
+            "id": 0,
+            "current": true,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_0.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 1,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_1.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 2,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_2.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 3,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_3.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 4,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_4.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 5,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_5.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 6,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_6.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 7,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_7.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 8,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_8.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 9,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_9.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 10,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_10.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 11,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_11.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 12,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_12.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 13,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_13.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 14,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_14.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 15,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_15.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 16,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_16.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 17,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_17.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 18,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_18.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 19,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_19.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 20,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_20.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 21,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_21.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 22,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_22.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 23,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_23.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 24,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_24.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 25,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_25.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 26,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_26.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 27,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_27.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 28,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_28.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 29,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_29.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 30,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_30.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 31,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_31.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 32,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_32.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 33,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_33.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 34,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_34.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 35,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_35.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 36,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_36.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 37,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_37.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 38,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_38.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 39,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_39.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 40,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_40.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 41,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_41.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 42,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_42.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 43,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_43.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 44,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_44.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 45,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_45.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 46,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_46.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 47,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_47.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 48,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_48.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 49,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_49.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 50,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_50.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 51,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_51.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 52,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_52.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 53,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_53.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 54,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_54.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 55,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_55.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 56,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_56.jpeg"
+        },
+        {
+            "type": "flat",
+            "id": 57,
+            "current": false,
+            "hotspotsImage": [],
+            "finalUrl": "/images/vehicule_exterieur/exterieur_57.jpeg"
+        }
+    ],
+    "scenes": [
+        {
+            "cameraPos": [
+                0.88155085174078,
+                0.471339371152806,
+                0.0265949806580635
+            ],
+            "type": "360",
+            "id": 1,
+            "current": true,
+            "hotspotsImage": [
+                {
+                    "url": "/images/hotspots/hotspots_1.jpg",
+                    "id": 1,
+                    "position": [
+                        -312.857273443038,
+                        -387.634035382989,
+                        37.4609545436382
+                    ]
+                },
+                {
+                    "url": "/images/hotspots/hotspots_2.jpg",
+                    "id": 2,
+                    "position": [
+                        -416.514684842512,
+                        -121.466178250344,
+                        247.62103337992
+                    ]
+                },
+                {
+                    "url": "/images/hotspots/hotspots_3.jpg",
+                    "id": 3,
+                    "position": [
+                        -486.535353809108,
+                        -86.8302659555323,
+                        69.7492900208207
+                    ]
+                },
+                {
+                    "url": "/images/hotspots/hotspots_4.jpg",
+                    "id": 4,
+                    "position": [
+                        450.480747314476,
+                        60.243818675231,
+                        206.855594644585
+                    ]
+                },
+                {
+                    "url": "/images/hotspots/hotspots_5.jpg",
+                    "id": 5,
+                    "position": [
+                        486.982209288746,
+                        64.4577288082082,
+                        -88.2608923173836
+                    ]
+                },
+                {
+                    "url": "/images/hotspots/hotspots_6.jpg",
+                    "id": 6,
+                    "position": [
+                        -74.0731258930372,
+                        -287.760509582819,
+                        401.40018274319
+                    ]
+                }
+            ],
+            "finalUrl": "/images/interieur_360.jpg"
+        }
+    ]
+}
