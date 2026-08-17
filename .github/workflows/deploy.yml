@@ -85,8 +85,6 @@ jobs:
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
 
-
-
       - name: Construire et publier l’image
         uses: docker/build-push-action@v6
 
@@ -158,14 +156,17 @@ jobs:
             
              REGISTRY_IMAGE='${{ env.IMAGE_NAME }}' \
              IMAGE_TAG='${{ github.sha }}' \
+             DOMAIN_NAME='${{ secrets.DOMAIN_NAME }}' \
              docker compose config && \
 
              REGISTRY_IMAGE='${{ env.IMAGE_NAME }}' \
              IMAGE_TAG='${{ github.sha }}' \
+             DOMAIN_NAME='${{ secrets.DOMAIN_NAME }}' \
              docker compose pull && \
 
              REGISTRY_IMAGE='${{ env.IMAGE_NAME }}' \
              IMAGE_TAG='${{ github.sha }}' \
+             DOMAIN_NAME='${{ secrets.DOMAIN_NAME }}' \
              docker compose up -d --remove-orphans"
 
 

@@ -12,7 +12,7 @@ services:
       traefik.enable: "true"
       traefik.docker.network: "proxy"
 
-      traefik.http.routers.vehicle-360-view.rule: "Host(`view360.giannimarchello.dev`)"
+      traefik.http.routers.vehicle-360-view.rule: "Host(`${DOMAIN_NAME}`)"
       traefik.http.routers.vehicle-360-view.entrypoints: "websecure"
       traefik.http.routers.vehicle-360-view.tls: "true"
       traefik.http.routers.vehicle-360-view.tls.certresolver: "letsencrypt"
