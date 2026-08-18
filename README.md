@@ -215,7 +215,7 @@ Les constantes centralisees dans `src/constants.ts` permettent d'ajuster le comp
 
 ## Qualite et CI
 
-Un workflow GitHub Actions (`.github/workflows/ci.yml`) execute lint, typecheck, tests et build sur chaque push et pull request vers `main`.
+Un workflow GitHub Actions (`.github/workflows/deploy.yml`) execute lint, typecheck, tests et build sur chaque push et pull request vers `main`.
 
 Requis : Node 20 (voir `.nvmrc`).
 
